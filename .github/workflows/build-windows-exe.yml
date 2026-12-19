@@ -2,7 +2,7 @@ name: build-windows-exe
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "main", "test" ]
   workflow_dispatch:
 
 jobs:
